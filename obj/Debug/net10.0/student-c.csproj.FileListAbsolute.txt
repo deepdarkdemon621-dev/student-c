@@ -1,0 +1,14 @@
+C:\coding\c\student-c\bin\Debug\net10.0\student-c.exe
+C:\coding\c\student-c\bin\Debug\net10.0\student-c.deps.json
+C:\coding\c\student-c\bin\Debug\net10.0\student-c.runtimeconfig.json
+C:\coding\c\student-c\bin\Debug\net10.0\student-c.dll
+C:\coding\c\student-c\bin\Debug\net10.0\student-c.pdb
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.GeneratedMSBuildEditorConfig.editorconfig
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.AssemblyInfoInputs.cache
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.AssemblyInfo.cs
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.csproj.CoreCompileInputs.cache
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.dll
+C:\coding\c\student-c\obj\Debug\net10.0\refint\student-c.dll
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.pdb
+C:\coding\c\student-c\obj\Debug\net10.0\student-c.genruntimeconfig.cache
+C:\coding\c\student-c\obj\Debug\net10.0\ref\student-c.dll
